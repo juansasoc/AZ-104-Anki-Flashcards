@@ -1,0 +1,26 @@
+Front	Back	Extra	Tags
+DNS-based global routing?	Traffic Manager	Health probes + routing methods.	domain:networking mode:dns
+Edge WAF + acceleration?	Azure Front Door Std/Prm + WAF	POP-based.	domain:networking mode:waf
+Internal L7 + WAF?	Application Gateway (WAF)	TLS offload + path rules.	domain:networking mode:l7
+L4 zone-redundant LB?	Standard Load Balancer	TCP/UDP.	domain:networking mode:l4
+Consistent egress IP?	NAT Gateway	Scalable SNAT.	domain:networking mode:egress
+Force inspection?	UDR next hop = Azure Firewall	Hub-spoke.	domain:networking mode:security
+Service vs private endpoints?	SE: public service; PE: private NIC	PE more restrictive.	domain:networking mode:pe
+Private DNS for PEs?	Private DNS zone linked to VNets	Auto-reg for some services.	domain:networking mode:dns
+Peering transitivity?	Not transitive	Use hub-spoke/vWAN.	domain:networking mode:peering
+Hybrid connectivity?	VPN Gateway or ExpressRoute	Choose per BW/SLA.	domain:networking mode:hybrid
+Subnet/NIC filtering?	NSGs	Stateful rules.	domain:networking mode:nsg
+Group targets in NSG?	ASGs	Target ASGs in rules.	domain:networking mode:nsg
+Avoid SNAT exhaustion?	NAT Gateway over SLB outbound	Higher limits.	domain:networking mode:egress
+Flow visibility?	NSG Flow Logs (Network Watcher)	Traffic Analytics insights.	domain:networking mode:monitoring
+Regional failover?	TM + regional frontends (AGW/FD)	DNS failover.	domain:networking mode:dr
+Private-only ingress?	Internal Application Gateway	Combine with WAF.	domain:networking mode:l7
+Transit control?	Firewall/Virtual WAN hub + UDRs	Central inspection.	domain:networking mode:architecture
+Expose PaaS privately?	Private endpoints + disable public	Private DNS required.	domain:networking mode:pe
+HTTPS enforcement at edge?	Front Door HTTPS + WAF policy	Redirect HTTP→HTTPS.	domain:networking mode:waf
+Connectivity test?	Connection monitor	Measure latency/availability.	domain:networking mode:monitoring
+Packet capture central?	Network Watcher packet capture	Automate captures.	domain:networking mode:ops
+AKS private L7 ingress?	AGIC with internal AGW	WAF features.	domain:networking mode:aks
+Peering vs V2V VPN?	Peering = backbone; VPN = encrypted over Internet	Different SLAs.	domain:networking mode:peering
+Block outbound Internet?	NSG denies + UDR to NVA/Firewall	Force tunneling.	domain:networking mode:security
+DDoS tier?	DDoS Protection Standard on VNet	Enhanced telemetry.	domain:networking mode:security

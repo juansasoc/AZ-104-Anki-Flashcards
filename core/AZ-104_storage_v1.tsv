@@ -1,0 +1,26 @@
+Front	Back	Extra	Tags
+Zone failure resilience?	ZRS	Synchronous across AZs.	domain:storage mode:redundancy
+Geo+zone+read?	RA-GZRS	Read on secondary.	domain:storage mode:redundancy
+Private access only?	Private endpoint + disable public network access	Blocks Internet path.	domain:storage mode:security
+Recover deleted blobs?	Versioning + soft delete	Set retention.	domain:storage mode:data-protection
+WORM compliance?	Immutable policy (time/legal)	Container scope.	domain:storage mode:security
+POSIX ACLs?	ADLS Gen2 (HNS)	Dir-based ACLs.	domain:storage mode:adls
+Cold long-term data?	Archive tier	Hours to rehydrate.	domain:storage mode:tiering
+Automatic tiering?	Lifecycle management	Hot→Cool→Archive rules.	domain:storage mode:tiering
+SMB with AD DS?	Azure Files + AD DS auth	Kerberos.	domain:storage mode:files
+Exfiltration prevention?	Private endpoint + disable public	Restrictive model.	domain:storage mode:security
+Mgmt vs Data plane roles?	Storage Account Contributor vs Blob Data Contributor	Separate scopes.	domain:storage mode:rbac
+Secretless access?	Managed Identity + RBAC	Avoid keys/SAS.	domain:storage mode:security
+Cross-account copy?	AzCopy/Data Factory	Preserve metadata.	domain:storage mode:migration
+Static website?	Enable static website on Blob	$web container.	domain:storage mode:web
+Blob eventing?	Event Grid for create/delete	Serverless trigger.	domain:storage mode:eventing
+Premium Files use case?	High IOPS SMB workloads	Provisioned/elastic tiers.	domain:storage mode:files
+At-rest encryption default?	SSE with MS-managed keys	Optional CMK.	domain:storage mode:security
+Disable key-based auth?	Block account key access; use AAD	Enforce via policy.	domain:storage mode:security
+Container soft delete?	Enable separately from blob soft delete	Protect container deletion.	domain:storage mode:data-protection
+File share snapshots?	Azure Files snapshots	Point-in-time restore.	domain:storage mode:files
+Private access from on-prem?	PE via VPN/ExpressRoute + Private DNS	No public endpoint.	domain:storage mode:network
+Prevent overwrite in retention?	Immutable policy time-based	Deny writes/deletes.	domain:storage mode:security
+Monitor auth patterns?	Diagnostic logs to LA; alert workbooks	Anomaly detection.	domain:storage mode:monitoring
+Rotate access keys?	Secondary first, re-point apps, rotate primary	Prefer AAD.	domain:storage mode:security
+GRS vs RA-GRS?	Both geo-redundant; RA-GRS adds read access	Pick per SLA/read needs.	domain:storage mode:redundancy

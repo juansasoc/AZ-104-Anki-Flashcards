@@ -1,0 +1,26 @@
+Front	Back	Extra	Tags
+Current agent?	Azure Monitor Agent (AMA) + DCR	Replaces MMA/OMS.	domain:monitoring mode:agent
+Centralize logs?	Diagnostic settings → Log Analytics	Can route to Storage/Event Hub.	domain:monitoring mode:logs
+CPU>80% for 15m alert?	Metric alert + Action Group	Email/webhook.	domain:monitoring mode:alerts
+Control-plane queries?	AzureActivity table (LA)	Administrative operations.	domain:monitoring mode:kql
+KQL alert?	Log alert on workspace with query	Schedule eval.	domain:monitoring mode:alerts
+Visual dashboards?	Azure Monitor Workbooks	Reusable views.	domain:monitoring mode:viz
+DCR scope?	Assign to subs/RGs/VMs using targeting/tags	Granular collection.	domain:monitoring mode:agent
+Notify external systems?	Action Group webhooks/ITSM	Integrations.	domain:monitoring mode:alerts
+Long-term storage?	Archive via diagnostic settings	Cheaper cold retention.	domain:monitoring mode:cost
+Baselining?	Metrics explorer + alerts on deviation	Per-resource.	domain:monitoring mode:metrics
+Platform health?	Resource Health + Service Health	Outages/incidents.	domain:monitoring mode:health
+VM insights?	Dependency agent (with AMA) where needed	Maps and perf.	domain:monitoring mode:vm
+What is LA workspace?	Central log store for Azure Monitor	KQL analytics.	domain:monitoring mode:logs
+KQL last 7d snippet?	| where TimeGenerated >= ago(7d)	Common filter.	domain:monitoring mode:kql
+KQL project snippet?	| project Col1, Col2	Column selection.	domain:monitoring mode:kql
+contains vs has?	contains=substring; has=token-aware	Prefer has for terms.	domain:monitoring mode:kql
+Budget alerts?	Cost Management budgets + alerts	Govern spend.	domain:monitoring mode:cost
+Track deletes by user?	AzureActivity filter OperationName has 'Delete'	Project Caller, RG.	domain:monitoring mode:kql
+App logs?	Application Insights	SDK/agent ingestion.	domain:monitoring mode:appinsights
+Reduce LA cost?	Filter via DCR; set retention/Archive tables	Tune ingestion.	domain:monitoring mode:cost
+Error code alerting?	Log alert with KQL matching code	Notify via Action Group.	domain:monitoring mode:alerts
+Export to SIEM?	Event Hub export or Data Export	Downstream ingestion.	domain:monitoring mode:integration
+Metrics vs Logs?	Metrics=time series; Logs=records	Different alert models.	domain:monitoring mode:concept
+At-scale monitoring?	Monitor + Workbooks + Alerts + Automation	Group by scope.	domain:monitoring mode:overview
+Agentless platform logs?	Activity Log + Resource Diagnostic settings	No VM agent needed.	domain:monitoring mode:platform

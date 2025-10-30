@@ -1,0 +1,26 @@
+Front	Back	Extra	Tags
+Stateless workloads fast boot?	Ephemeral OS disk	Non-persistent.	domain:compute mode:vm
+L4 distribution?	Standard Load Balancer	TCP/UDP probes.	domain:compute mode:lb
+Blue/green on VMs?	VMSS rolling upgrades + probes	Staged rollout.	domain:compute mode:deployment
+Golden images across regions?	Azure Compute Gallery	Version + replicate.	domain:compute mode:images
+Resize to diff family?	Stop (deallocate) then resize	Host change may be needed.	domain:compute mode:vm
+Higher SLA w/o AZs?	Availability Set	Fault/update domains.	domain:compute mode:ha
+Boot diagnostics usage?	Write to Storage; view console logs	Troubleshoot boot.	domain:compute mode:ops
+Performance disks?	Premium SSD v2 or Ultra Disk	Match IOPS/latency.	domain:compute mode:storage
+Post-deploy config?	VM extensions (Custom Script)	Automation at provision.	domain:compute mode:automation
+Serial console access?	Enable boot diagnostics; Serial Console	Troubleshoot kernel/boot.	domain:compute mode:ops
+Secrets on VMs?	Managed Identity + Key Vault	Avoid embedding secrets.	domain:compute mode:security
+Autoscale source?	Azure Monitor metrics (and custom)	VMSS scale rules.	domain:compute mode:scale
+Low-cost interruptible?	Spot VM	Eviction possible.	domain:compute mode:cost
+Host isolation?	Dedicated Host	Compliance/isolation.	domain:compute mode:security
+Image pipeline?	Azure Image Builder (Packer) → Gallery	Automated images.	domain:compute mode:images
+Agent for monitoring?	Azure Monitor Agent + DCR	Replaces MMA.	domain:compute mode:monitoring
+Grant API access to VM?	Managed Identity	No secrets in code.	domain:compute mode:identity
+Local temp disk persistence?	Not guaranteed; ephemeral	Use data disk for persistence.	domain:compute mode:storage
+Move VM to another RG?	Use Move; ensure dependencies	Some limits apply.	domain:compute mode:migration
+Auto-shutdown schedule?	DevTest Labs-like or Automation	Save costs.	domain:compute mode:cost
+Disk encryption?	SSE by default; ADE for guest OS	Check prerequisites.	domain:compute mode:security
+Backups?	Azure Backup (RSV)	Policy-based protection.	domain:compute mode:backup
+Scale set health?	Health probes + automatic repair	Replace unhealthy instances.	domain:compute mode:ha
+SSH/RDP limited exposure?	Just-in-time VM access (Defender) or Bastion	Reduce attack surface.	domain:compute mode:security
+Choose VM series?	Match workload (Dv, Ev, F, Lsv, etc.)	Balance CPU/mem/storage.	domain:compute mode:sizing

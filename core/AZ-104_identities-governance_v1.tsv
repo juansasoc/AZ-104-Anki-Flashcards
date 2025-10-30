@@ -1,0 +1,26 @@
+Front	Back	Extra	Tags
+Which RBAC role grants read-only access to all Azure resources?	Reader	Least privilege baseline for read-only.	domain:identities-governance mode:concept
+What role lets you assign RBAC without full Owner?	User Access Administrator	Manage role assignments at scope.	domain:identities-governance mode:rbac
+Enforce required tags at creation?	Azure Policy: require tag (deny)	Assign at MG/subscription.	domain:identities-governance mode:policy
+Where to audit role assignments?	Azure Activity Log (Administrative)	Filter by role assignment events.	domain:identities-governance mode:audit
+Standardize policy/RBAC across envs?	Bicep/ARM + Policy initiatives	Blueprint deprecated—use IaC + initiatives.	domain:identities-governance mode:governance
+JIT privileged access service?	PIM (Privileged Identity Management)	Approvals, MFA, audit.	domain:identities-governance mode:security
+Break-glass best practice?	Two cloud-only GA accounts excluded from CA	Monitor sign-ins; secure storage.	domain:identities-governance mode:security
+Prevent accidental deletion?	Resource lock: CanNotDelete	Blocks delete, allows updates.	domain:identities-governance mode:governance
+Least-privileged cost view?	Cost Management Reader	Visibility to cost data only.	domain:identities-governance mode:cost
+Restrict regions?	Policy: Allowed locations	Deny non-approved regions.	domain:identities-governance mode:policy
+Mgmt vs Data plane?	Mgmt: control (ARM); Data: service access	Different RBAC roles.	domain:identities-governance mode:concept
+Block Public IP creation?	Policy deny on 'publicIPAddresses'	Assign broadly.	domain:identities-governance mode:policy
+Export AAD logs?	Diagnostic settings → Log Analytics/Storage/Event Hub	Requires appropriate licensing.	domain:identities-governance mode:monitoring
+Delegate RBAC minimally?	Grant User Access Admin at scope	No resource modify rights.	domain:identities-governance mode:rbac
+Tag inheritance?	No automatic inheritance to children	Use policy/automation.	domain:identities-governance mode:tags
+Scope governance across subs?	Management groups	Apply policy/RBAC at scale.	domain:identities-governance mode:governance
+Require MFA for admins?	Conditional Access policies	Combine with PIM eligibility.	domain:identities-governance mode:security
+Binding elements of RBAC?	Principal → Role Definition → Scope (Role assignment)	Evaluated on each ARM request.	domain:identities-governance mode:rbac
+Where to see sign-in risk?	Identity Protection & Sign-in logs	Feed into CA policies.	domain:identities-governance mode:security
+Helpdesk password reset only?	Assign Helpdesk/Authentication Administrator	Least privilege for identity ops.	domain:identities-governance mode:roles
+Classic admin vs RBAC?	Use RBAC; remove co-admins	Classic is legacy.	domain:identities-governance mode:migration
+Automate license assignment?	Group-based licensing	Avoid direct assignment.	domain:identities-governance mode:licenses
+Control-plane ops log?	Activity Log	Resource logs separate per service.	domain:identities-governance mode:monitoring
+Author policy as code?	Store definitions in Git (Bicep/ARM)	Version, review, deploy.	domain:identities-governance mode:policy
+Track policy compliance?	Policy compliance blade + remediate	Export to LA for reporting.	domain:identities-governance mode:policy
