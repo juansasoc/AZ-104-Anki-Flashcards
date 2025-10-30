@@ -1,0 +1,2 @@
+Front	Back	Extra	Tags
+Example: Which role grants read-only to all Azure resources?	Reader role (built-in).	Least privilege baseline for view-only access.	domain:identities-governance mode:concept svc:rbac

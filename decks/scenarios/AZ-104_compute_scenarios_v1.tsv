@@ -1,0 +1,7 @@
+Front	Back	Extra	Tags
+Stateless workloads with fast boot.	Ephemeral OS disk.	Store state externally.	domain:compute mode:scenario
+Share golden image across regions.	Azure Compute Gallery.	"Version and replicate; RBAC share.
+
+ASCII:
+[Gallery] -> [Image Def] -> [Versions] -> [Regions]"	domain:compute mode:scenario
+Blue/green on VMSS with health checks.	VMSS rolling upgrades + probes.	Minimize downtime.	domain:compute mode:scenario

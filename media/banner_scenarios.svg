@@ -1,0 +1,14 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='420'>
+<defs><linearGradient id='g2' x1='0' x2='1' y1='0' y2='1'>
+<stop offset='0%' stop-color='#22c55e'/><stop offset='100%' stop-color='#16a34a'/>
+</linearGradient></defs>
+<rect width='1600' height='420' fill='url(#g2)'/>
+<g transform='translate(100,110)' stroke='white' stroke-width='6' fill='none'>
+<rect x='-20' y='-20' width='260' height='180' rx='18'/>
+<rect x='280' y='-20' width='260' height='180' rx='18'/>
+<rect x='580' y='-20' width='260' height='180' rx='18'/>
+<path d='M240,70 L280,70 M540,70 L580,70' stroke-linecap='round'/>
+</g>
+<text x='100' y='300' fill='white' font-family='Segoe UI, Arial' font-size='64' font-weight='700'>AZ-104 Scenario Decks</text>
+<text x='104' y='350' fill='white' opacity='0.9' font-family='Segoe UI, Arial' font-size='28'>Applied problems • Diagrams • Real-world rationale</text>
+</svg>

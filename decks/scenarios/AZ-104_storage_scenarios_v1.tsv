@@ -1,0 +1,7 @@
+Front	Back	Extra	Tags
+Block public access; allow private.	Private endpoint + disable public access.	"ASCII:
+[VNet] -- PE --> [Storage]
+(No public endpoint)"	domain:storage mode:scenario
+WORM compliance.	Immutable storage (time-based/legal) on container.	Retention window enforced.	domain:storage mode:scenario
+Tier cold data automatically.	Lifecycle management rules.	"Flow:
+[Hot]->30d->[Cool]->180d->[Archive]"	domain:storage mode:scenario

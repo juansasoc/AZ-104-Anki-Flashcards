@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1600' height='420'>
+<defs><linearGradient id='bg' x1='0' x2='1' y1='0' y2='1'>
+<stop offset='0%' stop-color='#1652B3'/><stop offset='100%' stop-color='#0E3E8C'/>
+</linearGradient></defs>
+<rect width='1600' height='420' fill='url(#bg)'/>
+<text x='120' y='190' fill='white' font-family='Segoe UI, Arial, sans-serif' font-size='72' font-weight='700'>AZ-104 Anki Flashcards</text>
+<text x='124' y='260' fill='white' font-family='Segoe UI, Arial, sans-serif' font-size='36' font-weight='500'>Azure Administrator</text>
+</svg>

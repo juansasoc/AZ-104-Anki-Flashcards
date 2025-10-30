@@ -1,0 +1,14 @@
+AZ-104 • 8-Week Minimalist Plan
+
+- Daily: 30–40 new cards + all reviews
+- Weekly: 2–3 hours Azure Portal/CLI labs based on weak domains
+- Rotation: concept → portal → CLI → scenario
+
+W1: Identities & Governance — RBAC, PIM, Policy
+W2: Compute — VM/VMSS, images, extensions
+W3: Storage — redundancy, SAS/keys, lifecycle
+W4: Networking — VNet/subnets, NSG/ASG, VPN/GW, Private DNS, NATGW
+W5: Monitoring — LA workspace, AMA, DCR, alerts
+W6: Mixed scenarios across domains, cost mgmt, locks, tags
+W7: Full pass & labs; tighten weak areas
+W8: Final pass; exam drill-down; sleep & hydration
