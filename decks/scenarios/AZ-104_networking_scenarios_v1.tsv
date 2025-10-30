@@ -1,5 +1,0 @@
-Front	Back	Extra	Tags
-Force egress via firewall.	UDR next hop = Azure Firewall.	Attach route table to subnet.	domain:networking mode:scenario
-Consistent outbound IP.	NAT Gateway on subnet.	Scalable SNAT + fixed IP.	domain:networking mode:scenario
-Private DNS for PEs across spokes.	Link Private DNS zone via hub.	"ASCII:
-[Spokes] --link--> [Hub] --link--> [Private DNS]"	domain:networking mode:scenario

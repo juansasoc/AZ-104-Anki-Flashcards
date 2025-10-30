@@ -1,9 +1,0 @@
-Front	Back	Extra	Tags
-Collect guest logs from VMs.	Azure Monitor Agent + DCR.	Replaces MMA/Diagnostics.	domain:monitoring mode:scenario
-CPU>80% for 15m alert.	Metric alert + Action Group.	Email + webhook on trigger.	domain:monitoring mode:scenario
-Who deleted resources last week?	KQL on AzureActivity (Administrative).	"Query TimeGenerated, Caller, OperationName, RG.
-
-KQL:
-AzureActivity
-| where OperationName has 'Delete' and TimeGenerated >= ago(7d)
-| project TimeGenerated, Caller, OperationName, ResourceGroup, ResultType"	domain:monitoring mode:scenario
